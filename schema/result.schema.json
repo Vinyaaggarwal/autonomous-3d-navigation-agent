@@ -1,0 +1,296 @@
+{
+  "$defs": {
+    "ErrorInfo": {
+      "description": "Structured error information for status='error'.",
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "details": {
+          "additionalProperties": true,
+          "title": "Details",
+          "type": "object"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "ErrorInfo",
+      "type": "object"
+    },
+    "RejectedRoute": {
+      "description": "A candidate route rejected by the deterministic validator.",
+      "properties": {
+        "waypoints": {
+          "items": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Waypoints",
+          "type": "array"
+        },
+        "strategy": {
+          "default": "default",
+          "title": "Strategy",
+          "type": "string"
+        },
+        "rejection_reason": {
+          "title": "Rejection Reason",
+          "type": "string"
+        },
+        "length_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Length M"
+        },
+        "min_clearance_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Clearance M"
+        },
+        "validation_details": {
+          "additionalProperties": true,
+          "title": "Validation Details",
+          "type": "object"
+        }
+      },
+      "required": [
+        "waypoints",
+        "rejection_reason"
+      ],
+      "title": "RejectedRoute",
+      "type": "object"
+    },
+    "RouteMetrics": {
+      "description": "Deterministic metrics computed for a route.",
+      "properties": {
+        "length_m": {
+          "minimum": 0.0,
+          "title": "Length M",
+          "type": "number"
+        },
+        "min_clearance_m": {
+          "minimum": 0.0,
+          "title": "Min Clearance M",
+          "type": "number"
+        },
+        "waypoint_count": {
+          "minimum": 2,
+          "title": "Waypoint Count",
+          "type": "integer"
+        },
+        "max_altitude_m": {
+          "title": "Max Altitude M",
+          "type": "number"
+        }
+      },
+      "required": [
+        "length_m",
+        "min_clearance_m",
+        "waypoint_count",
+        "max_altitude_m"
+      ],
+      "title": "RouteMetrics",
+      "type": "object"
+    },
+    "Shortfall": {
+      "description": "Explanation when fewer than 3 distinct valid routes are found.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "proven",
+            "budget_exhausted"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "reason"
+      ],
+      "title": "Shortfall",
+      "type": "object"
+    },
+    "ValidatedRoute": {
+      "description": "A mathematically validated and ranked route.",
+      "properties": {
+        "rank": {
+          "minimum": 1,
+          "title": "Rank",
+          "type": "integer"
+        },
+        "route_id": {
+          "title": "Route Id",
+          "type": "string"
+        },
+        "strategy": {
+          "title": "Strategy",
+          "type": "string"
+        },
+        "waypoints": {
+          "items": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Waypoints",
+          "type": "array"
+        },
+        "metrics": {
+          "$ref": "#/$defs/RouteMetrics"
+        }
+      },
+      "required": [
+        "rank",
+        "route_id",
+        "strategy",
+        "waypoints",
+        "metrics"
+      ],
+      "title": "ValidatedRoute",
+      "type": "object"
+    }
+  },
+  "description": "Top-level result JSON written by the application.",
+  "properties": {
+    "status": {
+      "enum": [
+        "ok",
+        "partial",
+        "infeasible",
+        "not_found",
+        "error"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "scene_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scene Id"
+    },
+    "preference": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Preference"
+    },
+    "routes": {
+      "items": {
+        "$ref": "#/$defs/ValidatedRoute"
+      },
+      "title": "Routes",
+      "type": "array"
+    },
+    "recommended_route": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ValidatedRoute"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "rejected_routes": {
+      "items": {
+        "$ref": "#/$defs/RejectedRoute"
+      },
+      "title": "Rejected Routes",
+      "type": "array"
+    },
+    "attempts": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Attempts",
+      "type": "integer"
+    },
+    "explanation": {
+      "default": "",
+      "title": "Explanation",
+      "type": "string"
+    },
+    "shortfall": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Shortfall"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "error": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ErrorInfo"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "constraints": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Constraints"
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "title": "PlanningResult",
+  "type": "object"
+}
