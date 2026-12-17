@@ -1,0 +1,20 @@
+{
+  "id": "case_c",
+  "bounds": {
+    "min": [0, 0, 0],
+    "max": [10, 10, 10]
+  },
+  "start": [1, 5, 2],
+  "goal": [9, 5, 2],
+  "max_altitude": 9.0,
+  "max_distance": 30.0,
+  "clearance": 0.5,
+  "obstacles": [
+    {
+      "id": "wall",
+      "min": [4, 0, 0],
+      "max": [6, 10, 10]
+    }
+  ],
+  "preference": "shortest"
+}
