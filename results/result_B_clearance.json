@@ -1,0 +1,326 @@
+{
+  "status": "ok",
+  "scene_id": "case_b",
+  "preference": "greatest_clearance",
+  "routes": [
+    {
+      "rank": 1,
+      "route_id": "route_1",
+      "strategy": "wide_clearance",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          1.0,
+          10.0,
+          2.0
+        ],
+        [
+          10.0,
+          10.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 19.099,
+        "min_clearance_m": 3.0,
+        "waypoint_count": 4,
+        "max_altitude_m": 2.0
+      }
+    },
+    {
+      "rank": 2,
+      "route_id": "route_2",
+      "strategy": "lateral_left",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.45,
+          7.55,
+          2.0
+        ],
+        [
+          6.55,
+          7.55,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 10.172,
+        "min_clearance_m": 0.55,
+        "waypoint_count": 4,
+        "max_altitude_m": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "route_id": "route_3",
+      "strategy": "lateral_right",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          2.5,
+          2.0
+        ],
+        [
+          6.5,
+          2.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 10.071,
+        "min_clearance_m": 0.5,
+        "waypoint_count": 4,
+        "max_altitude_m": 2.0
+      }
+    }
+  ],
+  "recommended_route": {
+    "rank": 1,
+    "route_id": "route_1",
+    "strategy": "wide_clearance",
+    "waypoints": [
+      [
+        1.0,
+        5.0,
+        2.0
+      ],
+      [
+        1.0,
+        10.0,
+        2.0
+      ],
+      [
+        10.0,
+        10.0,
+        2.0
+      ],
+      [
+        9.0,
+        5.0,
+        2.0
+      ]
+    ],
+    "metrics": {
+      "length_m": 19.099,
+      "min_clearance_m": 3.0,
+      "waypoint_count": 4,
+      "max_altitude_m": 2.0
+    }
+  },
+  "rejected_routes": [
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          1.0,
+          9.5,
+          2.0
+        ],
+        [
+          4.0,
+          10.0,
+          2.0
+        ],
+        [
+          8.5,
+          10.0,
+          2.0
+        ],
+        [
+          9.5,
+          5.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "wide_clearance",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 1.035 m < 1.500 m).",
+      "length_m": 17.358,
+      "min_clearance_m": 2.959,
+      "validation_details": {
+        "waypoint_count": 6,
+        "max_waypoints": 30,
+        "length_m": 17.358,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 2.959,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 4.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4999,
+          7.5001,
+          2.0
+        ],
+        [
+          6.5001,
+          7.5001,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "lateral_left",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 4.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          7.5,
+          2.0
+        ],
+        [
+          6.5,
+          7.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "lateral_left",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 4.0
+      }
+    }
+  ],
+  "attempts": 3,
+  "explanation": "Found 3 distinct valid route(s). Recommended route (route_1, strategy=wide_clearance, preference=greatest_clearance): length 19.099 m, minimum clearance 3.000 m, waypoints 4, max altitude 2.000 m.",
+  "shortfall": null,
+  "error": null,
+  "constraints": {
+    "scene_id": "case_b",
+    "bounds": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        10.0,
+        10.0,
+        10.0
+      ]
+    },
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 4.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacles": [
+      {
+        "id": "O1",
+        "min": [
+          4.0,
+          3.0,
+          0.0
+        ],
+        "max": [
+          6.0,
+          7.0,
+          5.0
+        ]
+      },
+      {
+        "id": "O2",
+        "min": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          6.0,
+          2.0,
+          9.0
+        ]
+      }
+    ],
+    "preference": "greatest_clearance"
+  }
+}

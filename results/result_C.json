@@ -1,0 +1,59 @@
+{
+  "status": "infeasible",
+  "scene_id": "case_c",
+  "preference": "shortest",
+  "routes": [],
+  "recommended_route": null,
+  "rejected_routes": [],
+  "attempts": 1,
+  "explanation": "Navigation is infeasible: Mathematically proven infeasible: obstacles and their required clearance zones completely separate the start region from the goal region within the operating bounds and altitude limit.",
+  "shortfall": {
+    "kind": "proven",
+    "reason": "Mathematically proven infeasible: obstacles and their required clearance zones completely separate the start region from the goal region within the operating bounds and altitude limit."
+  },
+  "error": null,
+  "constraints": {
+    "scene_id": "case_c",
+    "bounds": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        10.0,
+        10.0,
+        10.0
+      ]
+    },
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacles": [
+      {
+        "id": "wall",
+        "min": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          6.0,
+          10.0,
+          10.0
+        ]
+      }
+    ],
+    "preference": "shortest"
+  }
+}

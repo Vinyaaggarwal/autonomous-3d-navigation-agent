@@ -1,0 +1,417 @@
+{
+  "status": "ok",
+  "scene_id": "case_a",
+  "preference": "shortest",
+  "routes": [
+    {
+      "rank": 1,
+      "route_id": "route_1",
+      "strategy": "visibility_graph",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.45,
+          2.45,
+          2.0
+        ],
+        [
+          6.55,
+          2.45,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 10.172,
+        "min_clearance_m": 0.55,
+        "waypoint_count": 4,
+        "max_altitude_m": 2.0
+      }
+    },
+    {
+      "rank": 2,
+      "route_id": "route_2",
+      "strategy": "lateral_left",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.45,
+          7.55,
+          2.0
+        ],
+        [
+          6.55,
+          7.55,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 10.172,
+        "min_clearance_m": 0.55,
+        "waypoint_count": 4,
+        "max_altitude_m": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "route_id": "route_3",
+      "strategy": "vertical_high",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.45,
+          2.45,
+          5.55
+        ],
+        [
+          6.55,
+          2.45,
+          5.55
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "metrics": {
+        "length_m": 13.121,
+        "min_clearance_m": 0.778,
+        "waypoint_count": 4,
+        "max_altitude_m": 5.55
+      }
+    }
+  ],
+  "recommended_route": {
+    "rank": 1,
+    "route_id": "route_1",
+    "strategy": "visibility_graph",
+    "waypoints": [
+      [
+        1.0,
+        5.0,
+        2.0
+      ],
+      [
+        3.45,
+        2.45,
+        2.0
+      ],
+      [
+        6.55,
+        2.45,
+        2.0
+      ],
+      [
+        9.0,
+        5.0,
+        2.0
+      ]
+    ],
+    "metrics": {
+      "length_m": 10.172,
+      "min_clearance_m": 0.55,
+      "waypoint_count": 4,
+      "max_altitude_m": 2.0
+    }
+  },
+  "rejected_routes": [
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4999,
+          2.4999,
+          2.0
+        ],
+        [
+          6.5001,
+          2.4999,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "visibility_graph",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 9.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4999,
+          7.5001,
+          2.0
+        ],
+        [
+          6.5001,
+          7.5001,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "lateral_left",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 9.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          7.5,
+          2.0
+        ],
+        [
+          6.5,
+          7.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "lateral_left",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 9.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          2.5,
+          2.0
+        ],
+        [
+          6.5,
+          2.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "lateral_right",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.070 m < 1.500 m).",
+      "length_m": 10.071,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.071,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.0,
+        "allowed_max_altitude_m": 9.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.4999,
+          2.4999,
+          5.5001
+        ],
+        [
+          6.5001,
+          2.4999,
+          5.5001
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "vertical_high",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.078 m < 1.500 m).",
+      "length_m": 12.95,
+      "min_clearance_m": 0.707,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 12.95,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.707,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 5.5,
+        "allowed_max_altitude_m": 9.0
+      }
+    },
+    {
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          2.5,
+          2.5
+        ],
+        [
+          6.5,
+          2.5,
+          2.5
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "strategy": "vertical_high",
+      "rejection_reason": "Not sufficiently distinct from existing valid route (min separation 0.503 m < 1.500 m).",
+      "length_m": 10.141,
+      "min_clearance_m": 0.5,
+      "validation_details": {
+        "waypoint_count": 4,
+        "max_waypoints": 30,
+        "length_m": 10.141,
+        "max_distance_m": 30.0,
+        "min_clearance_m": 0.5,
+        "required_clearance_m": 0.5,
+        "max_altitude_m": 2.5,
+        "allowed_max_altitude_m": 9.0
+      }
+    }
+  ],
+  "attempts": 4,
+  "explanation": "Found 3 distinct valid route(s). Recommended route (route_1, strategy=visibility_graph, preference=shortest): length 10.172 m, minimum clearance 0.550 m, waypoints 4, max altitude 2.000 m.",
+  "shortfall": null,
+  "error": null,
+  "constraints": {
+    "scene_id": "case_a",
+    "bounds": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        10.0,
+        10.0,
+        10.0
+      ]
+    },
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacles": [
+      {
+        "id": "O1",
+        "min": [
+          4.0,
+          3.0,
+          0.0
+        ],
+        "max": [
+          6.0,
+          7.0,
+          5.0
+        ]
+      }
+    ],
+    "preference": "shortest"
+  }
+}
